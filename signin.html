@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sign In | EventVerse</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <section class="signin-page">
+
+
+        <div class="signin-card">
+
+
+            <!-- Logo -->
+
+            <div class="signin-logo">
+                EventVerse
+            </div>
+
+
+            <!-- Heading -->
+
+            <h1>
+                Welcome Back
+            </h1>
+
+
+            <p class="signin-subtitle">
+                Sign in and start planning your
+                perfect event.
+            </p>
+
+
+            <!-- Sign In Form -->
+
+            <form onsubmit="loginUser(event)">
+
+
+                <div class="input-box">
+
+                    <label>
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter your username"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <label>
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="signin-btn">
+
+                    Sign In
+                    <span>→</span>
+
+                </button>
+
+
+            </form>
+
+
+            <p class="signin-note">
+                Your celebration starts here ✦
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+    <script>
+
+        function loginUser(event) {
+
+            event.preventDefault();
+
+
+            const username =
+                document.getElementById("username").value.trim();
+
+
+            const password =
+                document.getElementById("password").value.trim();
+
+
+            /*
+               No real username/password validation.
+
+               Any username and password will work,
+               as long as both fields are filled.
+            */
+
+            if (username !== "" && password !== "") {
+
+                window.location.href = "events.html";
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
+```

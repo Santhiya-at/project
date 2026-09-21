@@ -1,0 +1,2170 @@
+/* =========================================================
+   EVENTVERSE
+   COMPLETE COMMON CSS
+   Theme: Terracotta + Cream + Dark Brown
+========================================================= */
+
+
+/* =========================================================
+   GOOGLE FONT
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #fff8f0;
+
+    color: #4b2e24;
+
+    overflow-x: hidden;
+
+}
+
+
+/* =========================================================
+   COMMON SMALL TITLE
+========================================================= */
+
+.section-small-title {
+
+    color: #a6533b;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 14px;
+
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.main-header {
+
+    width: 100%;
+
+    min-height: 85px;
+
+    padding: 0 7%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #7d4030;
+
+    position: relative;
+
+    z-index: 10;
+
+    box-shadow:
+        0 5px 20px rgba(75, 46, 36, 0.12);
+
+}
+
+
+.site-logo {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 32px;
+
+    font-weight: 400;
+
+    color: #fffaf6;
+
+}
+
+
+.main-header nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 32px;
+
+}
+
+
+.main-header nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+
+}
+
+
+.main-header nav a:hover {
+
+    color: #f2d0c1;
+
+}
+
+
+/* =========================================================
+   HOME PAGE
+========================================================= */
+
+.welcome-page {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    background:
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85")
+        center / cover no-repeat;
+
+}
+
+
+.welcome-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            rgba(61, 31, 24, 0.68),
+            rgba(112, 55, 39, 0.63)
+        );
+
+}
+
+
+.welcome-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 800px;
+
+    padding: 30px;
+
+    color: white;
+
+}
+
+
+.welcome-small {
+
+    font-size: 11px;
+
+    letter-spacing: 6px;
+
+    color: #f7d8ca;
+
+    margin-bottom: 20px;
+
+}
+
+
+.welcome-content h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 90px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    margin-bottom: 10px;
+
+}
+
+
+.welcome-content h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 34px;
+
+    font-weight: 400;
+
+    color: #f3d0c0;
+
+    margin-bottom: 25px;
+
+}
+
+
+.welcome-text {
+
+    max-width: 620px;
+
+    margin: auto;
+
+    color: #fff4ee;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+}
+
+
+/* =========================================================
+   GENERAL BUTTON
+========================================================= */
+
+.explore-btn,
+.detail-book-btn,
+.package-btn,
+.success-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.explore-btn {
+
+    margin-top: 30px;
+
+    padding: 14px 29px;
+
+    background: #b86145;
+
+    color: white;
+
+    font-size: 13px;
+
+}
+
+
+.explore-btn:hover,
+.detail-book-btn:hover,
+.package-btn:hover,
+.success-btn:hover {
+
+    background: #91462f;
+
+    transform: translateY(-3px);
+
+}
+
+
+.explore-btn span,
+.detail-book-btn span,
+.package-btn span,
+.success-btn span {
+
+    font-size: 18px;
+
+}
+
+
+/* =========================================================
+   SIGN IN PAGE
+========================================================= */
+
+.signin-page {
+
+    min-height: calc(100vh - 85px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff8f0,
+            #f2d4c6,
+            #fff8f0
+        );
+
+}
+
+
+.signin-card {
+
+    width: 100%;
+
+    max-width: 450px;
+
+    padding: 45px;
+
+    background: #fffdf9;
+
+    border: 1px solid #e3c2b2;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 18px 45px rgba(91, 48, 35, 0.12);
+
+}
+
+
+.signin-logo {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 32px;
+
+    color: #914c37;
+
+    margin-bottom: 20px;
+
+}
+
+
+.signin-card h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 42px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 10px;
+
+}
+
+
+.signin-subtitle {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+
+}
+
+
+.input-box {
+
+    text-align: left;
+
+    margin-bottom: 20px;
+
+}
+
+
+.input-box label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #633628;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.input-box input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #ddbcad;
+
+    border-radius: 10px;
+
+    background: #fff8f0;
+
+    color: #4b2e24;
+
+    font-family: 'Poppins', sans-serif;
+
+    outline: none;
+
+}
+
+
+.input-box input:focus {
+
+    border-color: #b86145;
+
+    box-shadow:
+        0 0 0 3px rgba(184, 97, 69, 0.10);
+
+}
+
+
+.signin-btn {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #b86145;
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.signin-btn:hover {
+
+    background: #91462f;
+
+    transform: translateY(-3px);
+
+}
+
+
+.signin-btn span {
+
+    margin-left: 7px;
+
+}
+
+
+.signin-note {
+
+    margin-top: 22px;
+
+    color: #a66b58;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================================
+   EVENTS INTRO
+========================================================= */
+
+.events-intro {
+
+    padding: 70px 7% 35px;
+
+    text-align: center;
+
+    background: #fff8f0;
+
+}
+
+
+.events-intro h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 62px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 12px;
+
+}
+
+
+.events-intro > p:not(.section-small-title) {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   EVENTS
+========================================================= */
+
+.events-section {
+
+    padding: 35px 7% 80px;
+
+    background: #fff8f0;
+
+}
+
+
+.events-grid {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 24px;
+
+}
+
+
+.event-card {
+
+    overflow: hidden;
+
+    background: #fffdf9;
+
+    border: 1px solid #e3c4b5;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 25px rgba(91, 48, 35, 0.08);
+
+    transition: 0.3s;
+
+}
+
+
+.event-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 16px 32px rgba(91, 48, 35, 0.14);
+
+}
+
+
+.event-card img {
+
+    width: 100%;
+
+    height: 210px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
+
+}
+
+
+.event-card:hover img {
+
+    transform: scale(1.04);
+
+}
+
+
+.event-card-content {
+
+    padding: 22px;
+
+}
+
+
+.event-card-content h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 27px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 16px;
+
+}
+
+
+.event-card-content p {
+
+    display: none;
+
+}
+
+
+.view-btn {
+
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    background: #b86145;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.view-btn:hover {
+
+    background: #91462f;
+
+    transform: translateX(3px);
+
+}
+
+
+/* =========================================================
+   PACKAGES
+========================================================= */
+
+.packages-section,
+.packages-page {
+
+    padding: 75px 7% 90px;
+
+    background: #f7e1d7;
+
+}
+
+
+.packages-heading {
+
+    max-width: 700px;
+
+    margin: 0 auto 45px;
+
+    text-align: center;
+
+}
+
+
+.packages-heading h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 60px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 12px;
+
+}
+
+
+.packages-heading > p:not(.section-small-title) {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+.packages-grid {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.package-card {
+
+    padding: 35px 28px;
+
+    background: #fffdf9;
+
+    border: 1px solid #dfbdad;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 28px rgba(91, 48, 35, 0.08);
+
+    transition: 0.3s;
+
+}
+
+
+.package-card:hover {
+
+    transform: translateY(-7px);
+
+}
+
+
+.package-card.featured {
+
+    border: 2px solid #b86145;
+
+    transform: translateY(-8px);
+
+}
+
+
+.package-card.featured:hover {
+
+    transform: translateY(-13px);
+
+}
+
+
+.package-label {
+
+    color: #a6533b;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+
+}
+
+
+.package-card h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 38px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 10px;
+
+}
+
+
+.package-price {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 30px;
+
+    color: #b86145;
+
+    margin-bottom: 25px;
+
+}
+
+
+.package-card ul {
+
+    list-style: none;
+
+    text-align: left;
+
+    margin-top: 20px;
+
+}
+
+
+.package-card li {
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #edd8ce;
+
+    color: #806054;
+
+    font-size: 12px;
+
+}
+
+
+.package-card li:last-child {
+
+    border-bottom: none;
+
+}
+
+
+.package-btn {
+
+    margin-top: 20px;
+
+    padding: 12px 23px;
+
+    background: #b86145;
+
+    color: white;
+
+    font-size: 12px;
+
+}
+
+
+.package-description {
+
+    color: #806054;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   PACKAGE BOTTOM
+========================================================= */
+
+.package-bottom {
+
+    max-width: 700px;
+
+    margin: 70px auto 0;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: #fff1e9;
+
+    border-radius: 25px;
+
+}
+
+
+.package-bottom h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 40px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 12px;
+
+}
+
+
+.package-bottom p:not(.section-small-title) {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   EVENT DETAIL HERO
+========================================================= */
+
+.event-detail-hero {
+
+    height: 500px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+.detail-main-image {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.detail-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(71, 37, 27, 0.58),
+            rgba(150, 70, 48, 0.50)
+        );
+
+}
+
+
+.detail-overlay p {
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+
+    color: #f9ded2;
+
+}
+
+
+.detail-overlay h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 75px;
+
+    font-weight: 400;
+
+}
+
+
+/* =========================================================
+   EVENT DETAIL CONTENT
+========================================================= */
+
+.event-detail-content {
+
+    background: #fff8f0;
+
+    padding: 65px 7% 85px;
+
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.quote-box {
+
+    max-width: 800px;
+
+    margin: 0 auto 65px;
+
+    text-align: center;
+
+}
+
+
+.quote-box span {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 45px;
+
+    color: #c76f51;
+
+}
+
+
+.quote-box p {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 29px;
+
+    line-height: 1.5;
+
+    color: #703c2c;
+
+}
+
+
+/* =========================================================
+   DETAIL INTRO
+========================================================= */
+
+.detail-introduction {
+
+    max-width: 800px;
+
+    margin: auto;
+
+    text-align: center;
+
+}
+
+
+.detail-introduction h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 43px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 15px;
+
+}
+
+
+.detail-introduction p:not(.section-small-title) {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* Hide extra description if present */
+
+.detail-introduction p:not(.section-small-title):nth-of-type(n+2) {
+
+    display: none;
+
+}
+
+
+/* =========================================================
+   PROVIDE SECTION
+========================================================= */
+
+.provide-section {
+
+    max-width: 1100px;
+
+    margin: 75px auto 0;
+
+    text-align: center;
+
+}
+
+
+.provide-section h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 43px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 15px;
+
+}
+
+
+.provide-text {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.service-card {
+
+    padding: 28px 18px;
+
+    background: #fffdf9;
+
+    border: 1px solid #e4c5b6;
+
+    border-radius: 17px;
+
+    transition: 0.3s;
+
+}
+
+
+.service-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 25px rgba(92, 48, 35, 0.12);
+
+}
+
+
+.service-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    margin: 0 auto 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f2d5c8;
+
+    color: #a6533b;
+
+    font-size: 21px;
+
+}
+
+
+.service-card h3 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 21px;
+
+    font-weight: 400;
+
+    color: #81432f;
+
+    margin-bottom: 8px;
+
+}
+
+
+.service-card p {
+
+    color: #806054;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   BOOKING CTA
+========================================================= */
+
+.booking-cta {
+
+    max-width: 850px;
+
+    margin: 80px auto 0;
+
+    padding: 50px 30px;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f1d1c3,
+            #fff2e9
+        );
+
+}
+
+
+.booking-cta h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 42px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 15px;
+
+}
+
+
+.booking-cta p:not(.section-small-title) {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+.detail-book-btn {
+
+    margin-top: 23px;
+
+    padding: 13px 27px;
+
+    background: #b86145;
+
+    color: white;
+
+    font-size: 13px;
+
+}
+
+
+.back-events {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #8f4c37;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================================
+   BOOKING PAGE
+========================================================= */
+
+.booking-page {
+
+    min-height: 100vh;
+
+    background: #fff8f0;
+
+    padding: 65px 7% 85px;
+
+}
+
+
+.booking-heading {
+
+    max-width: 700px;
+
+    margin: 0 auto 40px;
+
+    text-align: center;
+
+}
+
+
+.booking-heading h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin-bottom: 12px;
+
+}
+
+
+.booking-heading p:not(.section-small-title) {
+
+    color: #806054;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+.booking-form-container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 42px;
+
+    background: #fffdf9;
+
+    border: 1px solid #e3c2b2;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(92, 48, 35, 0.09);
+
+}
+
+
+.booking-form {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 23px;
+
+}
+
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.form-group label {
+
+    margin-bottom: 7px;
+
+    color: #633628;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #ddbcad;
+
+    border-radius: 10px;
+
+    background: #fff8f0;
+
+    color: #4b2e24;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12px;
+
+    outline: none;
+
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #b86145;
+
+    box-shadow:
+        0 0 0 3px rgba(184, 97, 69, 0.10);
+
+}
+
+
+.form-group textarea {
+
+    resize: vertical;
+
+}
+
+
+.full-width {
+
+    grid-column: 1 / -1;
+
+}
+
+
+/* =========================================================
+   PACKAGE OPTIONS IN BOOKING
+========================================================= */
+
+.package-options {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+}
+
+
+.package-option {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 17px;
+
+    border: 1px solid #ddbcad;
+
+    border-radius: 12px;
+
+    background: #fff8f0;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.package-option:hover {
+
+    border-color: #b86145;
+
+    transform: translateY(-2px);
+
+}
+
+
+.package-option input {
+
+    accent-color: #a6533b;
+
+}
+
+
+.package-option span {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.package-option strong {
+
+    color: #703c2c;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 18px;
+
+    font-weight: 400;
+
+}
+
+
+.package-option small {
+
+    color: #9b6857;
+
+    font-size: 10px;
+
+}
+
+
+.booking-submit {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 8px;
+
+}
+
+
+.booking-submit .detail-book-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+/* =========================================================
+   SUCCESS PAGE
+========================================================= */
+
+.success-page {
+
+    min-height: calc(100vh - 85px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 70px 7%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff8f0,
+            #f3d8cb,
+            #fff8f0
+        );
+
+}
+
+
+.success-card {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    padding: 55px 45px;
+
+    text-align: center;
+
+    background: #fffdf9;
+
+    border: 1px solid #e4c1b2;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 50px rgba(92, 48, 35, 0.12);
+
+}
+
+
+.success-icon {
+
+    width: 72px;
+
+    height: 72px;
+
+    margin: 0 auto 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #b86145;
+
+    color: white;
+
+    font-size: 38px;
+
+}
+
+
+.success-card h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 53px;
+
+    font-weight: 400;
+
+    color: #703c2c;
+
+    margin: 10px 0 18px;
+
+}
+
+
+.success-message {
+
+    color: #633628;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+.success-submessage {
+
+    margin-top: 10px;
+
+    color: #806054;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+.success-divider {
+
+    width: 70px;
+
+    height: 1px;
+
+    margin: 30px auto;
+
+    background: #c98a73;
+
+}
+
+
+.success-brand {
+
+    color: #633628;
+
+    font-size: 14px;
+
+}
+
+
+.success-brand strong {
+
+    color: #a6533b;
+
+}
+
+
+.success-tagline {
+
+    margin-top: 7px;
+
+    color: #9b6857;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.success-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+
+}
+
+
+.success-btn {
+
+    padding: 13px 23px;
+
+    background: #b86145;
+
+    color: white;
+
+    font-size: 12px;
+
+}
+
+
+.success-home-btn {
+
+    padding: 12px 22px;
+
+    border: 1px solid #b86145;
+
+    border-radius: 30px;
+
+    color: #8f4c37;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.success-home-btn:hover {
+
+    background: #f3d8cb;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.site-footer {
+
+    padding: 40px 7% 25px;
+
+    text-align: center;
+
+    background: #4b2e24;
+
+    color: #f8e8df;
+
+}
+
+
+.site-footer h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 30px;
+
+    font-weight: 400;
+
+    margin-bottom: 8px;
+
+}
+
+
+.site-footer p {
+
+    color: #dfc4b8;
+
+    font-size: 12px;
+
+}
+
+
+.site-footer .copyright {
+
+    margin-top: 20px;
+
+    color: #bfa095;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .events-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .packages-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .service-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .main-header {
+
+        min-height: 75px;
+
+        padding: 0 5%;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 10px;
+
+    }
+
+
+    .site-logo {
+
+        font-size: 28px;
+
+    }
+
+
+    .main-header nav {
+
+        gap: 18px;
+
+    }
+
+
+    .main-header nav a {
+
+        font-size: 11px;
+
+    }
+
+
+    .welcome-content h1 {
+
+        font-size: 58px;
+
+    }
+
+
+    .welcome-content h2 {
+
+        font-size: 27px;
+
+    }
+
+
+    .welcome-text {
+
+        font-size: 12px;
+
+    }
+
+
+    .events-intro h1,
+    .packages-heading h1 {
+
+        font-size: 45px;
+
+    }
+
+
+    .events-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .packages-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .package-card.featured {
+
+        transform: none;
+
+    }
+
+
+    .package-card.featured:hover {
+
+        transform: translateY(-7px);
+
+    }
+
+
+    .service-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .event-detail-hero {
+
+        height: 400px;
+
+    }
+
+
+    .detail-overlay h1 {
+
+        font-size: 55px;
+
+    }
+
+
+    .quote-box p {
+
+        font-size: 23px;
+
+    }
+
+
+    .detail-introduction h2,
+    .provide-section h2,
+    .booking-cta h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .booking-form {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .full-width {
+
+        grid-column: auto;
+
+    }
+
+
+    .booking-form-container {
+
+        padding: 25px 20px;
+
+    }
+
+
+    .booking-heading h1 {
+
+        font-size: 43px;
+
+    }
+
+
+    .package-options {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .success-card {
+
+        padding: 45px 25px;
+
+    }
+
+
+    .success-card h1 {
+
+        font-size: 42px;
+
+    }
+
+
+    .success-buttons {
+
+        flex-direction: column;
+
+    }
+
+
+    .success-btn,
+    .success-home-btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+        text-align: center;
+
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .welcome-content {
+
+        padding: 20px;
+
+    }
+
+
+    .welcome-content h1 {
+
+        font-size: 48px;
+
+    }
+
+
+    .welcome-content h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .main-header nav {
+
+        gap: 12px;
+
+    }
+
+
+    .main-header nav a {
+
+        font-size: 10px;
+
+    }
+
+
+    .event-card img {
+
+        height: 230px;
+
+    }
+
+}
